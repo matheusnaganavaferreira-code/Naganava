@@ -1,0 +1,45 @@
+/* ESTILOS GERAIS */
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background 0.3s ease; /* Transição suave para tema escuro */
+}
+
+/* CABEÇALHO */
+header {
+    text-align: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 15px;
+}
+
+/* SEÇÕES DE CONTEÚDO */
+section {
+    margin: 25px 0;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil */
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    iframe {
+        width: 100%; /* Ocupa largura total em dispositivos pequenos */
+        height: auto; /* Altura proporcional */
+    }
+}
+
+/* TEMA ESCURO (controlado por JavaScript) */
+body.tema-escuro {
+    background-color: #222;
+    color: #f4f4f4;
+}
+
+body.tema-escuro section {
+    background-color: #333;
+}
